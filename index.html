@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixi → Skia MVP</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="controls">
+        <h1>Pixi → Skia</h1>
+        <p class="muted">
+          MVP конвертера Pixi.Container в Skia/CanvasKit render + vector PDF export.
+        </p>
+
+        <button id="add-random-shape" type="button">
+          Сгенерировать случайную линию/фигуру
+        </button>
+
+        <button id="reset-scene" type="button">
+          Сбросить сцену
+        </button>
+
+        <button id="export-pdf" type="button">
+          Экспорт в PDF
+        </button>
+
+        <div class="status-card">
+          <strong>Статус</strong>
+          <p id="status">Загрузка...</p>
+        </div>
+
+        <div class="log-card">
+          <strong>Event log</strong>
+          <ul id="event-log"></ul>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <section class="canvas-panel">
+          <header>
+            <span>Canvas 1</span>
+            <strong>Pixi.js legacy</strong>
+          </header>
+          <div id="pixi-host" class="canvas-frame"></div>
+        </section>
+
+        <section class="canvas-panel">
+          <header>
+            <span>Canvas 2</span>
+            <strong>Skia / CanvasKit</strong>
+          </header>
+          <div class="canvas-frame">
+            <canvas id="skia-canvas" width="520" height="360"></canvas>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
