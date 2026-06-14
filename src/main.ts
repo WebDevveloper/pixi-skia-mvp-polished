@@ -9,13 +9,15 @@ import { SkiaRenderer } from "./renderers/skiaRenderer";
 import { createRandomShape } from "./scene/randomShape";
 import { createSampleScene } from "./scene/sampleScene";
 
-const pixiHost = document.querySelector<HTMLElement>("#pixi-host");
-const skiaCanvas = document.querySelector<HTMLCanvasElement>("#skia-canvas");
-const addRandomButton = document.querySelector<HTMLButtonElement>("#add-random-shape");
-const resetButton = document.querySelector<HTMLButtonElement>("#reset-scene");
-const exportButton = document.querySelector<HTMLButtonElement>("#export-pdf");
-const statusElement = document.querySelector<HTMLElement>("#status");
-const eventLog = document.querySelector<HTMLUListElement>("#event-log");
+const pixiHost = document.querySelector<HTMLElement>("#pixi-host")!;
+const skiaCanvas = document.querySelector<HTMLCanvasElement>("#skia-canvas")!;
+const addRandomButton = document.querySelector<HTMLButtonElement>(
+  "#add-random-shape",
+)!;
+const resetButton = document.querySelector<HTMLButtonElement>("#reset-scene")!;
+const exportButton = document.querySelector<HTMLButtonElement>("#export-pdf")!;
+const statusElement = document.querySelector<HTMLElement>("#status")!;
+const eventLog = document.querySelector<HTMLUListElement>("#event-log")!;
 
 if (
   !pixiHost ||
